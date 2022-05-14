@@ -14,7 +14,7 @@ In the search results, you can sort items by some given stat by clicking on it, 
 
 # Break-down view
 
-You can hold down Ctrl key to see a breakdown of the items stats:
+You can hold down Ctrl key down while hover over items descriptions to see a breakdown of the items stats, and where they come from:
 
 ![image](https://user-images.githubusercontent.com/104942311/168430127-0390d787-4474-42c5-8d5c-166d7078af34.png)
 
