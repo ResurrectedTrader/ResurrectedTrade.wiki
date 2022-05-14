@@ -1,4 +1,29 @@
+# General rule of thumb
+
+All of the different selections are logical `AND` operations, so for example `Quality` and `Ethereal` both independent filters 
+that both need to be satisfied for the item to be filtered.
+
+This means there is no way to search for `Magic OR Ethereal` items. These would have to be conducted as separate searches.
+
+The exception to the rule is filters that allow selecting multiple values, for example `Item Tier` allows selecting multiple values.
+The different values within the same filter are logical `OR`s, which means that if you were to select `Exceptional` and `Elite` options, as well as `Ethereal`, the search would look for `(Exceptional OR Elite) AND Ethereal` items.
+
+# Value range filters
+
+Default value for a range includes all values, so `Min: <blank>, Max: <blank>` actually means `Min: -Infinity, Max: +Infinity`
+
+Ranges for singular values, for example `Strength required` simply expect the value to fall within the given range, 
+so `Min: <blank>, Max 154` would expect the `Strength required` value to fall between `[-Infinity, 154]` (inclusive at both ends).
+
+Values that have a range (for example `+10-20 Minimum damage`), would expect the lower bound to be above the minimum, and upper bound to be below the maximum.
+
+For example `Min: 5, Max: 40` value filter for range `+10-20 Minimum damage` translates to `5 <= 10 AND 20 <= 40`
+
+This applies to to ALL ranges, except for stat group min/max counts that are explained below.
+
 # Stat groups
+
+Stat groups are also `AND`ed between them.
 
 ## Stat group min/max counts
 
@@ -9,12 +34,12 @@ By default, as seen here:
 it will expect to find items that have both stats.
 
 The `Min`/`Max` values on the header (rather than on the individual stats) controls how many of the stats
-we expect to find from the group.
+we expect to find from the group, which effectively means that all stats are logical `AND`s.
 
 Namely:
 * `Min: 1, Max: <blank>` - would match items which have atleast one of the two stats.
 * `Min: <blank>, Max: 1` - would match items that only have one of the stats, i.e - exclude items that have both stats.
-* `Min: <blank>, Max: <blank>` - equivalent to `Min: 2, Max: 2` in the scenario above.
+* `Min: <blank>, Max: <blank>` - equivalent to `Min: 2, Max: 2` in the scenario above. Note that this is different behaviour to value range filters, and only applies to counts for the stat group.
 
 ## Stat group negation
 
