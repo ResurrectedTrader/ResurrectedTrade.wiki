@@ -1,3 +1,3 @@
 Welcome to the ResurrectedTrade wiki!
 
-https://github.com/ResurrectedTrader/ResurrectedTrade/wiki/Using-search
+Check out how to use the search: [Using search](https://github.com/ResurrectedTrader/ResurrectedTrade/wiki/Using-search)
