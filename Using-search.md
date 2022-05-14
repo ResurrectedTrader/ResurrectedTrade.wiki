@@ -10,7 +10,15 @@ The different values within the same filter are logical `OR`s, which means that 
 
 # Sorting
 
-In the search results, you can sort items by clicking on any of the stats, or items price, or listing age.
+In the search results, you can sort items by some given stat by clicking on it, or clicking on items price, or listing age.
+
+# Break-down view
+
+You can hold down Ctrl key to see a breakdown of the items stats:
+
+![image](https://user-images.githubusercontent.com/104942311/168430127-0390d787-4474-42c5-8d5c-166d7078af34.png)
+
+
 
 # Value range filters
 
