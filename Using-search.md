@@ -1,7 +1,7 @@
 # General rule of thumb
 
-All of the different selections are logical `AND` operations, so for example `Quality` and `Ethereal` both independent filters 
-that both need to be satisfied for the item to be filtered.
+All of the different search filters are logical `AND` operations, so for example `Quality` and `Ethereal` both independent filters 
+that both need to be satisfied for the item to match them.
 
 This means there is no way to search for `Magic OR Ethereal` items. These would have to be conducted as separate searches.
 
