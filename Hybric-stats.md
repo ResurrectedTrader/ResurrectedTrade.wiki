@@ -1,5 +1,3 @@
-# Hybrid stats
-
 ## Filtering
 
 Note some stats are hybrid, for example `All Resistances +#` is actually 4 different stats, one for each resistance type, but all with the same value, hence the display gets grouped into `All Resistances +#`.
